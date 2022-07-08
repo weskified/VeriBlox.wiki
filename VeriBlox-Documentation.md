@@ -3,8 +3,7 @@
 
 # Getting Started
 ## Verification Setup
-The verification setup for VeriBlox is pretty simple.\
-Type in `/setup <role>` in any channel to make VeriBlox make a Verification Channel for you.
+
 
 # Tools and Utilities
 ## Moderation
