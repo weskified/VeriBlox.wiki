@@ -1,2 +1,2 @@
-Discord Support Server
+## Support Server
 https://discord.gg/EHNtECJRKA
