@@ -8,6 +8,8 @@
 # VeriBlox Terms of Service
 Last Modified: 2022-6-12
 
+---
+
 # VeriBlox Privacy Policy
 Last Modified: 2022-6-16
 
