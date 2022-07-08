@@ -9,7 +9,7 @@ Last Modified: 2022-7-8
 - Third-party Services: Applications, websites, etc. that are outside Discord, such as ROBLOX.
 - Guild: Commonly known as a Discord server.
 
-## TERMS OF USE
+## Terms of Use
 Unless otherwise specified, the terms of use detailed in this section apply generally when using this Application.\
 Single or additional conditions of use or access may apply in specific scenarios and in such cases are additionally indicated within this document.\
 By using this Application, Users confirm to meet the following requirements:
