@@ -34,6 +34,17 @@ Verifying from VeriBlox is not an easy process.
 ## MaLBlock (Malicious Link Blocking)
 ## Roblox Account Age Requirement
 
-# Configuration
+# Customization
+These are commands to customize things for your server.
+
 ## Verified Role
+To change the Verified Role for your server, you can type in the following command below to change your Verified Role.
+```
+/verifiedrole <discordRole>
+```
+
 ## Welcome Message
+To setup a custom Welcome Message for your server, You can type in the following command below to add / edit your Welcome Message.
+```
+/welcomemessage <message>
+```
