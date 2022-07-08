@@ -2,11 +2,15 @@
 | :----------: | :------------------------------------------------------
 
 Welcome to the VeriBlox Documentation!
-
+pls help i need to sleep
 
 # Getting Started
 ## Verification Setup
+Setting up a Verification Channel for VeriBlox is really easy by typing in `/setup [verifiedRole]`!\
+VeriBlox will do the others for You so you don't have to.
+
 ## Verifying from VeriBlox
+Verifying from VeriBlox
 
 # Commands
 ## Legend
