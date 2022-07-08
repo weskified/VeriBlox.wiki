@@ -3,9 +3,16 @@
 
 # Getting Started
 ## Verification Setup
+## Verifying from VeriBlox
 
-
-# Tools and Utilities
+# Tools
 ## Moderation
+### Kicking Users
+### Banning Users
+### Banning Roblox Accounts
 
 ## MaLBlock (Malicious Link Blocking)
+
+# Configuration
+## Verified Role
+## Welcome Message
