@@ -1,1 +1,0 @@
-VeriBlox Terms of Service
