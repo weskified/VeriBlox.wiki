@@ -14,7 +14,7 @@ Setting up a Verification Channel for VeriBlox is really easy by typing in `/set
 VeriBlox will do the others for You so you don't have to.
 
 ## Verifying from VeriBlox
-Verifying from VeriBlox
+Verifying from VeriBlox is not an easy process.
 
 # Commands
 ## Help
