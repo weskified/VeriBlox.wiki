@@ -5,6 +5,16 @@
 ## Verification Setup
 ## Verifying from VeriBlox
 
+# Commands
+## Legend
+## Help
+## Invite
+## Verify
+## Whois
+## Avatar
+## Search
+## Delete Data
+
 # Tools
 ## Moderation
 ### Kicking Users
