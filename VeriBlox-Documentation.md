@@ -22,6 +22,7 @@
 ### Banning Roblox Accounts
 
 ## MaLBlock (Malicious Link Blocking)
+## Roblox Account Age Requirement
 
 # Configuration
 ## Verified Role
