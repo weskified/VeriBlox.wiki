@@ -6,11 +6,13 @@ All commands here can be Copy and Pasted, to save your time typing!
 
 # Getting Started
 ## Verification Setup
-Setting up a Verification Channel for VeriBlox is really easy by typing in `/setup <verifiedRole>`!\
-VeriBlox will do the others for You so you don't have to.
+Setting up a Verification Channel for VeriBlox is really easy by typing in the following below.
+```
+/setup verifiedrole:Members
+```
 
 ## Verifying from VeriBlox
-Verifying from VeriBlox is not an easy process.
+Verifying from VeriBlox. i still have to work on this tomorrow
 
 # Commands
 ## Help
@@ -26,16 +28,35 @@ Shows VeriBlox Invite
 ```
 
 ## Verify
+```
+/verify
+```
 
 ## Whois
+```
+/whois
+```
+### Showing more Whois Infomation
+```
+/whois moreinfo:True
+```
+### Showing a Member's Roblox Profile
+```
+/whois moreinfo:False (Faster) member:@VeriBlox#8780
+```
 ## Avatar
+
 ## Search
+### Showing more Search Information
+
 ## Delete Data
 
 # Tools
 ## Moderation
 ### Kicking Users
+
 ### Banning Users
+
 ### Banning Roblox Accounts
 You can ban Roblox Accounts on your Server by using the optional argument `ban_rblxaccount`.
 ```
