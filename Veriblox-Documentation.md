@@ -28,11 +28,13 @@ To kick a member in your server with VeriBlox, type in the following below.
 ```
 /kick <member:Member> <ban_rblxaccount:Choice> [reason:Text]
 ```
+
 ## Banning
 To ban a member in your server with VeriBlox, type in the following below.
 ```
 /ban <member:Member> <ban_rblxaccount:Choice> [reason:Text]
 ```
+
 ## Banning Roblox Account
 To kick or ban a member in your server including their Roblox Account, you can set the `ban_rblxaccount:Choice` to Yes.
 ```
@@ -41,12 +43,18 @@ To kick or ban a member in your server including their Roblox Account, you can s
 ```
 /ban <member:Member> ban_rblxaccount:Yes [reason:Text]
 ```
+
 ## Unbanning Roblox Account
 To unban a Roblox Account in your server, you can type in the following below.
 ```
 /unban <username:Text>
 ```
+
 # Tools
-## MaLBlock
-Malicious Link Blocking removes any malicious links in your server sent by malicious users.
+## Veriblox MaLBlock
+VeriBlox Malicious Link Blocking removes any malicious links in your server sent by users. you can type in the following below.
+```
+/malblock
+```
+This can be Enabled or Disabled by using the command again.
 
