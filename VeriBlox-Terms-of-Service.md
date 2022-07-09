@@ -25,12 +25,12 @@ Users are responsible for keeping their login credentials confidential and safe.
 By registering, Users agree to be fully responsible for all activities that occur under their username and password.
 Users are required to immediately and unambiguously inform the Owner via the contact details indicated in this document, if they think their personal information, including but not limited to User accounts, access credentials or personal data, have been violated, unduly disclosed or stolen.
 
-## Account termination
+## Account Termination
 Users can terminate their account and stop using the Service at any time by doing the following:
 - By using the tools provided for account termination on this Application.
-- By contacting 
+- By contacting the Owner of the Application.
 
-## Acceptable use
+## Acceptable Use
 This Application and the Service may only be used within the scope of what they are provided for, under these Terms and applicable law.
 
 Users are solely responsible for making sure that their use of this Application and/or the Service violates no applicable law, regulations or third-party rights.
