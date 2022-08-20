@@ -30,8 +30,6 @@ The data is used by the application across Discord guilds, application features 
 We only store less of the data we had collected to ensure the running of the application is smooth. The information including:
 
 - User's ROBLOX ID;
-- User's ROBLOX Name;
-- User's ROBLOX Display Name;
 - User's Discord ID;
 - Discord Guild's ID.
 
