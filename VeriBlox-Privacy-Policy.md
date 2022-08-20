@@ -1,4 +1,4 @@
-Last Modified: 2022-6-16
+Last Modified: 2022-8-20
 
 ## Terms
 - We: The VeriBlox developers.
@@ -11,8 +11,6 @@ Last Modified: 2022-6-16
 We uses third-party services to gather information of users outside Discord. The information including (but not limited to):
 
 - User's ROBLOX ID;
-- User's ROBLOX Name;
-- User's ROBLOX Display Name;
 - User's ROBLOX Profile Description.
 
 As for inside Discord itself, we will also gather information including:
