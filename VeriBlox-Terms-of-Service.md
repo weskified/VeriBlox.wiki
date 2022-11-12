@@ -3,7 +3,7 @@ Last Modified: 2022-7-8
 - Please note that some provisions in these Terms may only apply to certain categories of Users. In particular, certain provisions may only apply to Consumers or to those Users that do not qualify as Consumers. Such limitations are always explicitly mentioned within each affected clause. In the absence of any such mention, clauses apply to all Users.
 
 ## Terms
-- We: The VeriBlox developers.
+- Owner: The VeriBlox developer.
 - User: The people who uses and interacts with the application, including you.
 - Application: The bot, VeriBlox.
 - Third-party Services: Applications, websites, etc. that are outside Discord, such as ROBLOX.
