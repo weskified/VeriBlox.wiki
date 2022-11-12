@@ -1,19 +1,18 @@
-Last Modified: 2022-8-20
+Last Modified: 2022-11-12
 
 ## Terms
-- We: The VeriBlox developers.
+- Developer: The VeriBlox developer.
 - User: The people who uses and interacts with the application, including you.
 - Application: The bot, VeriBlox.
 - Third-party Services: Applications, websites, etc. that are outside Discord, such as ROBLOX.
 - Guild: Commonly known as a Discord server.
 
-## How we collect Data and what Data we Collect
-We uses third-party services to gather information of users outside Discord. The information including (but not limited to):
+## How the Developer collect Data and what Data the Developer Collect
+The Developer uses third-party services to gather information of users outside Discord. The information including (but not limited to):
 
 - User's ROBLOX ID;
-- User's ROBLOX Profile Description.
 
-As for inside Discord itself, we will also gather information including:
+As for inside Discord itself, The Developer will also gather information including:
 
 - User's ID;
 - Guild's ID.
