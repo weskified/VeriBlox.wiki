@@ -1,4 +1,4 @@
-Last Modified: 2022-7-8
+Last Modified: 2022-11/12
 
 - Please note that some provisions in these Terms may only apply to certain categories of Users. In particular, certain provisions may only apply to Consumers or to those Users that do not qualify as Consumers. Such limitations are always explicitly mentioned within each affected clause. In the absence of any such mention, clauses apply to all Users.
 
